@@ -1,7 +1,6 @@
 -- Nexo lead capture table.
--- Run this in the Supabase SQL editor (or via `supabase db push`) after
--- creating your project, then set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY
--- in Vercel env vars.
+-- ALREADY APPLIED to the live project "nexo-leads" (jyecpqoaseelwnnqrhne,
+-- us-east-1). Kept here as the schema source of truth / for rebuilding.
 
 create table if not exists public.leads (
   id uuid primary key default gen_random_uuid(),
@@ -20,9 +19,14 @@ create table if not exists public.leads (
   notes text
 );
 
--- The site writes with the service-role key (bypasses RLS). Lock the table
--- down for anonymous/authenticated API access.
 alter table public.leads enable row level security;
+
+-- The public site may INSERT leads (form submissions) but never read,
+-- update, or delete them. Management happens via the dashboard.
+create policy "public can submit leads"
+  on public.leads for insert
+  to anon
+  with check (true);
 
 create index if not exists leads_created_at_idx on public.leads (created_at desc);
 create index if not exists leads_status_idx on public.leads (status);
