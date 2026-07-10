@@ -561,7 +561,7 @@ export const WORK: WorkItem[] = [
     title: "Premium skincare product photography",
     category: "Product Photography",
     description:
-      "Amazon-ready hero image with premium studio lighting — generated from a basic phone photo, no studio booked.",
+      "Amazon-ready hero images with premium studio lighting — generated from basic phone photos, no studio booked.",
     image: "/work/product-skincare.jpg",
     serviceSlug: "product-photography",
   },
@@ -579,7 +579,7 @@ export const WORK: WorkItem[] = [
     title: "Exterior remodel visualization",
     category: "Contractors",
     description:
-      "Photorealistic 'after' rendering for a roofing and siding bid — the homeowner saw their finished house before signing.",
+      "Photorealistic 'after' renderings for roofing and siding bids — homeowners see their finished house before they sign.",
     image: "/work/remodel-after.jpg",
     serviceSlug: "remodel-visualization",
   },
@@ -606,7 +606,7 @@ export const WORK: WorkItem[] = [
     title: "Virtual staging for a vacant listing",
     category: "Real Estate",
     description:
-      "Empty living room staged into a warm, styled space for MLS — delivered in 48 hours at ~5% of physical staging cost.",
+      "Empty living rooms staged into warm, styled spaces for MLS — 48-hour turnaround at ~5% of physical staging cost.",
     image: "/work/virtual-staging.jpg",
     serviceSlug: "product-photography",
   },

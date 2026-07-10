@@ -164,8 +164,9 @@ export default function HomePage() {
               Made by Nexo
             </h2>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-ink-200">
-              Every image below was produced with our AI engine under human
-              creative direction — the same pipeline that will produce yours.
+              Concept previews of the work we produce — from product scenes to
+              ad creatives. Ask us for full-resolution samples in your
+              industry.
             </p>
           </div>
           <Link

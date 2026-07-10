@@ -24,9 +24,9 @@ export default function WorkPage() {
             Made by <span className="text-gradient">Nexo</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-200">
-            Every piece below was produced with our AI engine under human
-            creative direction. This is the pipeline that will produce your
-            visuals — judge it yourself.
+            Concept previews of the categories we produce. Want to judge the
+            real thing? Request a free sample made for your business — that
+            IS the portfolio piece that matters.
           </p>
         </div>
       </section>
@@ -47,6 +47,9 @@ export default function WorkPage() {
               <figcaption className="p-6">
                 <p className="text-xs font-semibold uppercase tracking-wider text-signal-300">
                   {w.category}
+                  <span className="ml-2 rounded-full border border-white/10 px-2 py-0.5 font-medium normal-case tracking-normal text-ink-400">
+                    Concept preview
+                  </span>
                 </p>
                 <h2 className="mt-2 text-lg font-bold text-white">{w.title}</h2>
                 <p className="mt-2 text-sm leading-relaxed text-ink-200">
