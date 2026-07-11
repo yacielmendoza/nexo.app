@@ -1,8 +1,8 @@
-# Nexo Brand Guide
+# Nexoz Studio Brand Guide
 
 ## Brand story
 
-Nexo (from *nexus* — the connection point) exists because world-class visuals became a luxury good, and small businesses were priced out for decades. AI changed the economics; Nexo adds the missing ingredient — taste — and connects Main Street businesses to big-brand creative power. We are the nexus between AI capability and business results.
+Nexoz (from *nexus* — the connection point) exists because world-class visuals became a luxury good, and small businesses were priced out for decades. Nexoz Studio, the visual-production arm of Nexoz Digital, adds the missing ingredient AI alone can't provide — taste — and connects Main Street businesses to big-brand creative power. We are the nexus between AI capability and business results.
 
 ## Brand personality
 
@@ -20,8 +20,8 @@ Nexo (from *nexus* — the connection point) exists because world-class visuals 
 
 ## Logo
 
-- **Mark:** four nodes connected in an "N" — the nexus motif. Files: `public/brand/nexo-mark.svg`, full lockups in `nexo-logo-dark.svg` / `nexo-logo-light.svg`, favicon `app/icon.svg`.
-- Wordmark is lowercase **nexo**, bold, tight tracking.
+- **Mark:** four nodes connected in an "N" — the nexus motif, shared with the parent Nexoz Digital mark. Files: `public/brand/nexo-mark.svg`, full lockups in `nexo-logo-dark.svg` / `nexo-logo-light.svg`, favicon `app/icon.svg`.
+- Wordmark lockup: **Nexoz** (bold, tight tracking, full-brightness) + **Studio** (medium weight, muted tone) — same two-tone pattern the parent site uses for "Nexoz Digital."
 - Clear space: one node-diameter around the mark. Don't recolor the gradient, rotate, or add effects.
 
 ## Color system

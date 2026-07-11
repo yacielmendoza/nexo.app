@@ -46,4 +46,4 @@
 
 ## Social distribution
 
-Repurpose every blog post → 3 carousel posts (LinkedIn/Instagram) + 1 before/after reel. The production SOP for client work applies to our own marketing: Nexo's feed is the portfolio.
+Repurpose every blog post → 3 carousel posts (LinkedIn/Instagram) + 1 before/after reel. The production SOP for client work applies to our own marketing: Nexoz Studio's feed is the portfolio.

@@ -109,7 +109,7 @@ export default function AdminPage() {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-white">
-            Nexo · Admin
+            Nexoz Studio · Admin
           </h1>
           <p className="mt-1 text-sm text-ink-300">
             Pipeline de leads y centro de operaciones

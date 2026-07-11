@@ -94,7 +94,7 @@ export default async function ServicePage({ params }: Props) {
           </div>
           <div>
             <p className="text-sm font-semibold uppercase tracking-wider text-signal-300">
-              With Nexo
+              With Nexoz Studio
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink-100">
               {service.outcome}

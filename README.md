@@ -1,6 +1,6 @@
-# Nexo — AI-Powered Visual Studio
+# Nexoz Studio — AI-Powered Visual Studio
 
-**nexo.nexozdigital.com** — the AI visual studio by [Nexoz Digital](https://nexozdigital.com) · Agency-quality ad creatives, product photography, branding, social content, and remodel visualizations for US small businesses — AI-produced, human-directed, delivered in days.
+**studio.nexozdigital.com** — the AI visual studio by [Nexoz Digital](https://nexozdigital.com) · Agency-quality ad creatives, product photography, branding, social content, and remodel visualizations for US small businesses — AI-produced, human-directed, delivered in days.
 
 This repository contains the entire operating company: the production website AND the business operating system (strategy, marketing, sales, operations, legal).
 
@@ -16,10 +16,9 @@ npm run build  # production build
 
 - All page copy lives in `content/site.ts` — edit services, niches, pricing, FAQs in one place.
 - Lead capture: forms post to `app/api/lead/route.ts` → Supabase `leads` table (schema: `supabase/migrations/001_create_leads.sql`). Until env vars are set, submissions return a graceful email fallback.
-- Showcase images in `public/work/` are **branded concept illustrations** (regenerate: `node scripts/generate-work-images.mjs`). Swap each for real AI-generated client work as it accrues — same filename, 1600×1200. One real generation is already queued in the owner's Higgsfield account.
 - Env template: `.env.example`.
 - **Admin backend at `/admin`** (HTTP Basic Auth): leads pipeline with status + notes, KPI tiles, and quick links to every operations tool. Requires env vars `ADMIN_PASSWORD` (login) and `SUPABASE_SERVICE_ROLE_KEY` (data access — Supabase dashboard → Project Settings → API keys).
-- Showcase imagery is AI-generated (prompt log: `business/brand/image-prompts.md`) and served from the generation platform's CDN via `content/images.ts`; download + localize into `public/` when convenient.
+- Showcase imagery is AI-generated (prompt log: `business/brand/image-prompts.md`) and served from the generation platform's CDN via `content/images.ts`; download + localize into `public/` for full independence from that CDN when convenient. `scripts/generate-work-images.mjs` is a local SVG-illustration fallback generator (not run automatically) in case the CDN is ever unavailable.
 
 ## The operating manual (`business/`)
 
@@ -44,13 +43,14 @@ npm run build  # production build
 
 Everything below requires the owner's accounts/identity; all other systems are built and operational.
 
-1. **Deploy** — connect this repo to Vercel (or use the existing deployment), production branch = default branch after merging the PR.
-2. **Domain** — add `nexo.nexozdigital.com` in Vercel project → Domains, then create the CNAME it indicates at the DNS provider of `nexozdigital.com`.
-3. **Lead storage (5 min)** — create a free project at supabase.com (US region) → SQL editor → run `supabase/migrations/001_create_leads.sql` → copy URL + service-role key into Vercel env vars (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`) → redeploy → submit a test lead on `/start` and confirm the row.
-4. **Email** — pick a sending setup (Google Workspace for 1:1 outreach; MailerLite/Brevo/Resend for sequences). Load `business/marketing/email-sequences.md`. Add a booking link (Calendly/Cal.com) to the templates.
-5. **Payments** — create Stripe payment links for the 3 tiers + common projects; paste into the proposal template.
+1. **Deploy** — ✅ done. Repo connected to Vercel (project `nexo-app`); merge the PR and set Production Branch to `main` so future pushes auto-promote (see task history — a manual redeploy briefly pinned production to a stale build).
+2. **Domain** — add `studio.nexozdigital.com` in the Vercel project → Domains → CNAME `studio` → `cname.vercel-dns.com.` at the DNS provider of `nexozdigital.com`. DNS is being migrated off SiteGround to Namecheap BasicDNS; see the DNS migration table shared with the owner (preserves Google Workspace mail + adds Resend + Vercel apex/www/studio records).
+3. **Lead storage** — ✅ done. Live Supabase project `nexo-leads` (`jyecpqoaseelwnnqrhne`, us-east-1), `leads` table migrated with insert-only RLS for the public form. Set `SUPABASE_SERVICE_ROLE_KEY` in Vercel env vars to unlock `/admin`.
+4. **Email** — Resend domain `nexozdigital.com` created; DNS records (DKIM/SPF/MX for the `send` subdomain) are part of the same DNS migration as step 2. Booking link (Calendly) already wired into the site and email templates.
+5. **Payments** — ✅ done in Stripe test mode: 3 subscription products + payment links created. Switch the Stripe connector to live mode and re-run to get production payment links before taking real payments.
 6. **Analytics (optional)** — Vercel Analytics is already live; add a GA4 property ID as `NEXT_PUBLIC_GA_ID` if wanted. Submit `sitemap.xml` in Google Search Console after DNS.
-7. **Portfolio** — replace `public/work/*.jpg` concept illustrations with real generations as they're produced (check the queued Higgsfield job).
+7. **Portfolio** — ✅ done. 10 AI-generated showcase images live via `content/images.ts` (prompt log: `business/brand/image-prompts.md`). Localize into `public/` when convenient.
 8. **Ads (when ready)** — Meta Business account → campaigns per `business/marketing/meta-ads-copy.md`, pointed at `/for/*` pages.
 9. **Legal** — LLC + EIN + bank, attorney pass on ToS/privacy, trademark search (`business/legal/flags.md`).
 10. **Start selling today (no dependencies)** — the outreach playbook (`business/sales/outreach-scripts.md`) works with just an email address: 20 touches/day, free samples, close by email.
+11. **Parent agency site** — ✅ done. `nexozdigital.com` main site deployed to a separate Vercel project (`nexozdigital`); add the domain there once DNS points to Vercel.

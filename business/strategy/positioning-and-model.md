@@ -10,7 +10,7 @@ The default creative department for Main Street America — the first name an SM
 
 ## Positioning statement
 
-**For** US small businesses that live or die on looking credible **who** can't afford agencies and don't have time for DIY tools, **Nexo** is an AI-powered visual studio **that** delivers agency-quality ad creatives, product photography, branding, and content in days at a fraction of agency cost. **Unlike** freelancer marketplaces and self-serve AI tools, **we** pair human creative direction with an AI production engine and package it as simple, outcome-priced products with 48–72 hour turnarounds.
+**For** US small businesses that live or die on looking credible **who** can't afford agencies and don't have time for DIY tools, **Nexoz Studio** is an AI-powered visual studio **that** delivers agency-quality ad creatives, product photography, branding, and content in days at a fraction of agency cost. **Unlike** freelancer marketplaces and self-serve AI tools, **we** pair human creative direction with an AI production engine and package it as simple, outcome-priced products with 48–72 hour turnarounds.
 
 ## Unique value proposition
 

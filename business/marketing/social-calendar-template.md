@@ -1,6 +1,6 @@
 # 30-Day Social Content Calendar Template
 
-Reusable month structure for client work (SOP-04) and for Nexo's own feed. Four content pillars, rotating; ~22 posting days/month. Swap pillar mix by niche (restaurants heavier on product, dental heavier on trust).
+Reusable month structure for client work (SOP-04) and for Nexoz Studio's own feed. Four content pillars, rotating; ~22 posting days/month. Swap pillar mix by niche (restaurants heavier on product, dental heavier on trust).
 
 **Pillars:** 🟣 Offer (sell) · 🔵 Proof (show) · 🟢 Help (teach) · 🟡 Human (connect)
 
@@ -15,4 +15,4 @@ Reusable month structure for client work (SOP-04) and for Nexo's own feed. Four 
 
 **Format mix per month:** ~60% single image · 25% carousel · 15% story-first graphics. Every post ships with caption + hashtag set (10–15, mixed reach sizes).
 
-**Nexo's own feed:** same template; pillars map to before/afters (🔵), visual-marketing tips (🟢), founder/process (🟡), plan/offer features (🟣). The feed is the portfolio — hold it to the client QA gate.
+**Nexoz Studio's own feed:** same template; pillars map to before/afters (🔵), visual-marketing tips (🟢), founder/process (🟡), plan/offer features (🟣). The feed is the portfolio — hold it to the client QA gate.

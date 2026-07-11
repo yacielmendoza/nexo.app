@@ -31,7 +31,9 @@ export function Logo({ size = 32 }: { size?: number }) {
   return (
     <span className="flex items-center gap-2.5">
       <LogoMark size={size} />
-      <span className="text-xl font-bold tracking-tight text-white">nexo</span>
+      <span className="text-xl font-bold tracking-tight text-white">
+        Nexoz <span className="font-medium text-ink-300">Studio</span>
+      </span>
     </span>
   );
 }

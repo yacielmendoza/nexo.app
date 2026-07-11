@@ -5,7 +5,7 @@ import { SITE } from "@/content/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Nexo is an AI-powered visual studio built on one belief: small businesses deserve big-brand creative. Human direction, AI production, small-business prices.",
+    "Nexoz Studio is an AI-powered visual production team built on one belief: small businesses deserve big-brand creative. Human direction, AI production, small-business prices.",
   alternates: { canonical: `${SITE.url}/about` },
 };
 
@@ -54,7 +54,7 @@ export default function AboutPage() {
             </p>
             <p>
               <strong className="text-white">
-                Nexo pairs senior creative direction with an AI production
+                Nexoz Studio pairs senior creative direction with an AI production
                 engine
               </strong>{" "}
               — so a five-person business gets the visual firepower of a

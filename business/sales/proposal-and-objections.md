@@ -10,7 +10,7 @@
 
 ## Proposal template (send as email or 1-page PDF — never more than 1 page)
 
-> **{Business} × Nexo — proposal**
+> **{Business} × Nexoz Studio — proposal**
 > **Goal:** {the revenue outcome in their words}
 > **What we'll deliver:** {bulleted scope with quantities and formats}
 > **Turnaround:** first batch within 72h of intake; ongoing {SLA}

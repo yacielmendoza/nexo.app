@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-4">
           <div>
-            <Link href="/" aria-label="Nexo home">
+            <Link href="/" aria-label="Nexoz Studio home">
               <Logo />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-300">
@@ -97,7 +97,7 @@ export function Footer() {
             © {new Date().getFullYear()} {SITE.legalName}. All rights reserved.
           </span>
           <span>
-            Nexo is an AI visual studio by{" "}
+            Nexoz Studio is the AI visual production team of{" "}
             <a
               href="https://nexozdigital.com"
               className="text-ink-300 transition hover:text-white"

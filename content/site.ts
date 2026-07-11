@@ -1,14 +1,14 @@
 import { IMAGES } from "./images";
 
 export const SITE = {
-  name: "Nexo",
+  name: "Nexoz Studio",
   legalName: "Nexoz Digital Solutions",
   parentBrand: "Nexoz Digital",
-  domain: "nexo.nexozdigital.com",
-  url: "https://nexo.nexozdigital.com",
+  domain: "studio.nexozdigital.com",
+  url: "https://studio.nexozdigital.com",
   tagline: "AI-powered visuals that win customers",
   description:
-    "Nexo is the AI-powered visual studio by Nexoz Digital. Ad creatives, product photography, branding, and social content for US small businesses — delivered in days, not weeks.",
+    "Nexoz Studio is the AI-powered visual production team at Nexoz Digital. Ad creatives, product photography, branding, and social content for US small businesses — delivered in days, not weeks.",
   email: "hello@nexozdigital.com",
   bookingUrl: "https://calendly.com/yaciel-nexozdigital/30min",
   cta: "Get your free visual audit",

@@ -2,12 +2,12 @@
 
 ⚠️ **This file lists items needing attention or licensed review. The privacy policy and ToS shipped on the site are solid standard templates but have NOT been reviewed by an attorney — get a one-time review (~$500–1,500) before meaningful revenue.**
 
-## 1. Trademark — "Nexo"
+## 1. Trademark — "Nexoz" / "Nexoz Studio" / "Nexoz Digital"
 
-"Nexo" is used by a well-known crypto lending company (nexo.com) and others in unrelated classes. Creative/design services (Nice class 35/42) are likely clear of the finance class, but:
-- [ ] Run a USPTO TESS search for "Nexo" in classes 35, 42 before spending on brand equity
+Lower risk than the earlier standalone "Nexo" naming: "Nexoz" is a distinct coined word, and the crypto lender that prompted the original flag (nexo.com, "Nexo") is a closer match to the bare word "Nexo" than to "Nexoz." Still worth diligence before spending on brand equity:
+- [ ] Run a USPTO TESS search for "Nexoz," "Nexoz Studio," and "Nexoz Digital" in classes 35 (advertising/business services) and 42 (design/tech services)
 - [ ] Consider filing our own mark once revenue justifies (~$350/class DIY)
-- Mitigation: consistently brand as "Nexo Visual Studio" in legal/formal contexts.
+- Mitigation: always use the full "Nexoz Studio" (never bare "Nexoz") in legal/formal contexts, and keep the "by Nexoz Digital" attribution visible on the site footer as evidence of consistent, non-confusing use.
 
 ## 2. AI-generated content — commercial use & copyright
 

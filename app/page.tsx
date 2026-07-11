@@ -191,7 +191,7 @@ export default function HomePage() {
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Made by Nexo
+              Made by Nexoz Studio
             </h2>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-ink-200">
               Concept previews of the work we produce — from product scenes to

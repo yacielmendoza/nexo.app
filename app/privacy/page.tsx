@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         <div>
           <h2 className="text-xl font-bold text-white">1. Who we are</h2>
           <p className="mt-3">
-            {SITE.legalName} (&quot;Nexo,&quot; &quot;we,&quot; &quot;us&quot;)
+            {SITE.legalName} (&quot;Nexoz Studio,&quot; &quot;we,&quot; &quot;us&quot;)
             operates {SITE.url}. This policy explains what personal information
             we collect, how we use it, and the choices you have. Questions:{" "}
             <a href={`mailto:${SITE.email}`} className="text-signal-300 underline">

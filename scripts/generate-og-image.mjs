@@ -34,13 +34,16 @@ const svg = `
     <circle cx="60.5" cy="24.7" r="6.9" fill="#4EE1FF"/>
     <circle cx="60.5" cy="63.2" r="6.9" fill="#00D4FF"/>
   </g>
-  <text x="208" y="150" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#F2F3F8">nexo</text>
+  <text x="208" y="150" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="700" letter-spacing="-1.5">
+    <tspan font-size="52" fill="#F2F3F8">Nexoz </tspan>
+    <tspan font-size="42" font-weight="500" fill="#8B93AD">Studio</tspan>
+  </text>
 
   <text x="92" y="330" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#FFFFFF">Visuals that win customers.</text>
   <text x="92" y="420" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="url(#brand)">Delivered in days.</text>
 
   <text x="92" y="510" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="400" fill="#B9BFD3">Ad creatives · Product photography · Branding · Social content</text>
-  <text x="92" y="560" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="600" fill="#8B93AD">nexo.app</text>
+  <text x="92" y="560" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="600" fill="#8B93AD">studio.nexozdigital.com</text>
 </svg>`;
 
 await sharp(Buffer.from(svg))

@@ -28,7 +28,7 @@ export function middleware(request: NextRequest) {
 
   return new NextResponse("Authentication required", {
     status: 401,
-    headers: { "WWW-Authenticate": 'Basic realm="Nexo Admin"' },
+    headers: { "WWW-Authenticate": 'Basic realm="Nexoz Studio Admin"' },
   });
 }
 

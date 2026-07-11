@@ -7,7 +7,7 @@ import { WORK, SITE } from "@/content/site";
 export const metadata: Metadata = {
   title: "Our Work",
   description:
-    "AI-generated, human-directed visual work by Nexo: product photography, ad creatives, remodel visualizations, virtual staging, and more.",
+    "AI-generated, human-directed visual work by Nexoz Studio: product photography, ad creatives, remodel visualizations, virtual staging, and more.",
   alternates: { canonical: `${SITE.url}/work` },
 };
 
@@ -21,7 +21,7 @@ export default function WorkPage() {
         />
         <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-20 text-center sm:px-6">
           <h1 className="mx-auto max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            Made by <span className="text-gradient">Nexo</span>
+            Made by <span className="text-gradient">Nexoz Studio</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-200">
             Concept previews of the categories we produce. Want to judge the

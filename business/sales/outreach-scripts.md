@@ -13,7 +13,7 @@ Subject lines that work: `{business} on {platform}` · `your {listing/menu/ad} p
 
 > Hi {first_name} — I was looking at {specific thing: "your Elm St listing" / "your menu on DoorDash" / "your Facebook ad from last week"} and noticed {specific, kind, true observation about a visual gap}.
 >
-> I run Nexo, an AI-powered visual studio for {niche}. Rather than pitch you, I'd rather just show you: send me {one photo of X} and I'll send back {the niche free sample} — free, no strings, yours to use either way.
+> I run Nexoz Studio, an AI-powered visual studio for {niche}. Rather than pitch you, I'd rather just show you: send me {one photo of X} and I'll send back {the niche free sample} — free, no strings, yours to use either way.
 >
 > Worst case you get a free {sample}. Deal?
 >

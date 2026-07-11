@@ -19,7 +19,7 @@ export default function TermsPage() {
           <h2 className="text-xl font-bold text-white">1. Agreement</h2>
           <p className="mt-3">
             These terms govern your use of {SITE.url} and the creative services
-            provided by {SITE.legalName} (&quot;Nexo&quot;). By purchasing a
+            provided by {SITE.legalName} (&quot;Nexoz Studio&quot;). By purchasing a
             subscription or project, you agree to these terms.
           </p>
         </div>
@@ -27,7 +27,7 @@ export default function TermsPage() {
         <div>
           <h2 className="text-xl font-bold text-white">2. Services</h2>
           <p className="mt-3">
-            Nexo provides visual content production — including ad creatives,
+            Nexoz Studio provides visual content production — including ad creatives,
             product imagery, brand identity, social content, and visualizations
             — produced with AI-assisted tools under human creative direction.
             Deliverables, quantities, and turnaround times are defined by the
@@ -59,7 +59,7 @@ export default function TermsPage() {
           <h2 className="text-xl font-bold text-white">5. Ownership and license</h2>
           <p className="mt-3">
             Upon full payment, you own full commercial usage rights to final
-            delivered assets. Nexo retains the right to display delivered work
+            delivered assets. Nexoz Studio retains the right to display delivered work
             in its portfolio unless you request otherwise in writing. You are
             responsible for the materials you provide — you warrant that you
             have the rights to any photos, logos, or content you send us.
@@ -96,9 +96,9 @@ export default function TermsPage() {
         <div>
           <h2 className="text-xl font-bold text-white">8. Limitation of liability</h2>
           <p className="mt-3">
-            To the maximum extent permitted by law, Nexo&apos;s total liability
+            To the maximum extent permitted by law, Nexoz Studio&apos;s total liability
             arising from the services is limited to the amounts you paid us in
-            the three months preceding the claim. Nexo is not liable for
+            the three months preceding the claim. Nexoz Studio is not liable for
             indirect, incidental, or consequential damages.
           </p>
         </div>

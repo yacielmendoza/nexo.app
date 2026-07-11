@@ -19,7 +19,7 @@ Subject: `Your free visual audit is in the queue`
 >
 > One thing that speeds this up: reply with a link to whatever you most want improved (your Instagram, a listing, your menu on DoorDash, a job photo).
 >
-> — {founder_name}, Nexo
+> — {founder_name}, Nexoz Studio
 
 **Email 2 — day 1: deliver the audit** *(manual/personalized — see SOP-06)*
 Subject: `{business}: your visual audit + 3 samples inside`
@@ -59,7 +59,7 @@ Subject: `Closing your file (for now)`
 ## Sequence 2 — Client onboarding → retention (triggers on first payment)
 
 **Email 1 — instant: welcome + intake**
-Subject: `Welcome to Nexo — 2 minutes to kick off`
+Subject: `Welcome to Nexoz Studio — 2 minutes to kick off`
 Welcome, set expectations (what arrives when), link to intake form (brand assets, offers, calendar, references). Promise: first batch within 72h of intake completion.
 
 **Email 2 — on first delivery**
