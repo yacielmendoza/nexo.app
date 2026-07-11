@@ -1,6 +1,6 @@
 # Nexo — AI-Powered Visual Studio
 
-**nexo.app** · Agency-quality ad creatives, product photography, branding, social content, and remodel visualizations for US small businesses — AI-produced, human-directed, delivered in days.
+**nexo.nexozdigital.com** — the AI visual studio by [Nexoz Digital](https://nexozdigital.com) · Agency-quality ad creatives, product photography, branding, social content, and remodel visualizations for US small businesses — AI-produced, human-directed, delivered in days.
 
 This repository contains the entire operating company: the production website AND the business operating system (strategy, marketing, sales, operations, legal).
 
@@ -18,6 +18,8 @@ npm run build  # production build
 - Lead capture: forms post to `app/api/lead/route.ts` → Supabase `leads` table (schema: `supabase/migrations/001_create_leads.sql`). Until env vars are set, submissions return a graceful email fallback.
 - Showcase images in `public/work/` are **branded concept illustrations** (regenerate: `node scripts/generate-work-images.mjs`). Swap each for real AI-generated client work as it accrues — same filename, 1600×1200. One real generation is already queued in the owner's Higgsfield account.
 - Env template: `.env.example`.
+- **Admin backend at `/admin`** (HTTP Basic Auth): leads pipeline with status + notes, KPI tiles, and quick links to every operations tool. Requires env vars `ADMIN_PASSWORD` (login) and `SUPABASE_SERVICE_ROLE_KEY` (data access — Supabase dashboard → Project Settings → API keys).
+- Showcase imagery is AI-generated (prompt log: `business/brand/image-prompts.md`) and served from the generation platform's CDN via `content/images.ts`; download + localize into `public/` when convenient.
 
 ## The operating manual (`business/`)
 
@@ -43,7 +45,7 @@ npm run build  # production build
 Everything below requires the owner's accounts/identity; all other systems are built and operational.
 
 1. **Deploy** — connect this repo to Vercel (or use the existing deployment), production branch = default branch after merging the PR.
-2. **Domain** — point `nexo.app` DNS to Vercel; set the domain on the Vercel project.
+2. **Domain** — add `nexo.nexozdigital.com` in Vercel project → Domains, then create the CNAME it indicates at the DNS provider of `nexozdigital.com`.
 3. **Lead storage (5 min)** — create a free project at supabase.com (US region) → SQL editor → run `supabase/migrations/001_create_leads.sql` → copy URL + service-role key into Vercel env vars (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`) → redeploy → submit a test lead on `/start` and confirm the row.
 4. **Email** — pick a sending setup (Google Workspace for 1:1 outreach; MailerLite/Brevo/Resend for sequences). Load `business/marketing/email-sequences.md`. Add a booking link (Calendly/Cal.com) to the templates.
 5. **Payments** — create Stripe payment links for the 3 tiers + common projects; paste into the proposal template.

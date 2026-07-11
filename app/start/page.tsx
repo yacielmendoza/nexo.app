@@ -56,7 +56,16 @@ export default function StartPage() {
             </ol>
             <div className="card-surface mt-10 rounded-2xl p-5">
               <p className="text-sm leading-relaxed text-ink-200">
-                Prefer email? Write to{" "}
+                Prefer to talk it through?{" "}
+                <a
+                  href={SITE.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-signal-300 hover:text-signal-400"
+                >
+                  Book a free 30-minute call
+                </a>
+                . Or email{" "}
                 <a
                   href={`mailto:${SITE.email}`}
                   className="font-semibold text-signal-300 hover:text-signal-400"

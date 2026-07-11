@@ -1,12 +1,16 @@
+import { IMAGES } from "./images";
+
 export const SITE = {
   name: "Nexo",
-  legalName: "Nexo Visual Studio",
-  domain: "nexo.app",
-  url: "https://nexo.app",
+  legalName: "Nexoz Digital Solutions",
+  parentBrand: "Nexoz Digital",
+  domain: "nexo.nexozdigital.com",
+  url: "https://nexo.nexozdigital.com",
   tagline: "AI-powered visuals that win customers",
   description:
-    "Nexo is an AI-powered visual studio for US small businesses. Ad creatives, product photography, branding, and social content — delivered in days, not weeks.",
-  email: "hello@nexo.app",
+    "Nexo is the AI-powered visual studio by Nexoz Digital. Ad creatives, product photography, branding, and social content for US small businesses — delivered in days, not weeks.",
+  email: "hello@nexozdigital.com",
+  bookingUrl: "https://calendly.com/yaciel-nexozdigital/30min",
   cta: "Get your free visual audit",
 };
 
@@ -562,7 +566,7 @@ export const WORK: WorkItem[] = [
     category: "Product Photography",
     description:
       "Amazon-ready hero images with premium studio lighting — generated from basic phone photos, no studio booked.",
-    image: "/work/product-skincare.jpg",
+    image: IMAGES.productSkincare,
     serviceSlug: "product-photography",
   },
   {
@@ -571,7 +575,7 @@ export const WORK: WorkItem[] = [
     category: "Restaurants",
     description:
       "Delivery-app and menu photography that makes people order — shot by AI, styled by a human, no kitchen downtime.",
-    image: "/work/restaurant-dish.jpg",
+    image: IMAGES.restaurantDish,
     serviceSlug: "product-photography",
   },
   {
@@ -580,7 +584,7 @@ export const WORK: WorkItem[] = [
     category: "Contractors",
     description:
       "Photorealistic 'after' renderings for roofing and siding bids — homeowners see their finished house before they sign.",
-    image: "/work/remodel-after.jpg",
+    image: IMAGES.remodelAfter,
     serviceSlug: "remodel-visualization",
   },
   {
@@ -589,7 +593,7 @@ export const WORK: WorkItem[] = [
     category: "Ad Creative",
     description:
       "Scroll-stopping campaign creative with bold hook and clean offer hierarchy, delivered as one of 20 test variations.",
-    image: "/work/ad-creative.jpg",
+    image: IMAGES.adCreative,
     serviceSlug: "meta-ads",
   },
   {
@@ -598,7 +602,7 @@ export const WORK: WorkItem[] = [
     category: "Ecommerce",
     description:
       "Product-in-use lifestyle photography with an AI-generated model and environment — no casting, no location fees.",
-    image: "/work/lifestyle-scene.jpg",
+    image: IMAGES.lifestyleScene,
     serviceSlug: "product-photography",
   },
   {
@@ -607,7 +611,7 @@ export const WORK: WorkItem[] = [
     category: "Real Estate",
     description:
       "Empty living rooms staged into warm, styled spaces for MLS — 48-hour turnaround at ~5% of physical staging cost.",
-    image: "/work/virtual-staging.jpg",
+    image: IMAGES.virtualStaging,
     serviceSlug: "product-photography",
   },
 ];

@@ -92,8 +92,19 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-12 border-t border-white/5 pt-6 text-sm text-ink-400">
-          © {new Date().getFullYear()} {SITE.legalName}. All rights reserved.
+        <div className="mt-12 flex flex-col gap-2 border-t border-white/5 pt-6 text-sm text-ink-400 sm:flex-row sm:items-center sm:justify-between">
+          <span>
+            © {new Date().getFullYear()} {SITE.legalName}. All rights reserved.
+          </span>
+          <span>
+            Nexo is an AI visual studio by{" "}
+            <a
+              href="https://nexozdigital.com"
+              className="text-ink-300 transition hover:text-white"
+            >
+              {SITE.parentBrand}
+            </a>
+          </span>
         </div>
       </div>
     </footer>

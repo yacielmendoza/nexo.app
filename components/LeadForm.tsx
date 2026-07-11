@@ -46,6 +46,14 @@ export function LeadForm({ defaultNiche }: { defaultNiche?: string }) {
           We received your request and will reply within one business day with
           your free visual audit. Check your inbox for a confirmation.
         </p>
+        <a
+          href={SITE.bookingUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-block rounded-lg border border-signal-500/50 px-5 py-2.5 text-sm font-semibold text-signal-300 transition hover:bg-signal-500/10"
+        >
+          Prefer to talk? Book a free 30-min call →
+        </a>
       </div>
     );
   }

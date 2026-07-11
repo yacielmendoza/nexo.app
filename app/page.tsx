@@ -3,6 +3,7 @@ import Image from "next/image";
 import { CtaSection } from "@/components/CtaSection";
 import { FaqList } from "@/components/FaqList";
 import { SERVICES, NICHES, PROCESS, HOME_FAQS, TIERS, WORK, SITE } from "@/content/site";
+import { IMAGES, SERVICE_IMAGES, NICHE_IMAGES } from "@/content/images";
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -38,40 +39,54 @@ export default function HomePage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden">
+        <Image
+          src={IMAGES.hero}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-60"
+        />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-40 left-1/2 h-[30rem] w-[60rem] -translate-x-1/2 rounded-full bg-signal-500/15 blur-3xl"
+          className="absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/85 to-ink-950/30"
         />
-        <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-20 text-center sm:px-6 sm:pt-28">
-          <p className="mx-auto inline-block rounded-full border border-signal-500/40 bg-signal-500/10 px-4 py-1.5 text-sm font-medium text-signal-300">
-            AI-powered visual studio for small businesses
-          </p>
-          <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-6xl">
-            Visuals that win customers.{" "}
-            <span className="text-gradient">Delivered in days.</span>
-          </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-200">
-            Ad creatives, product photography, branding, and social content —
-            produced by an AI engine, directed by human creatives, priced for
-            small business. The output of a $10k agency without the $10k.
-          </p>
-          <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Link
-              href="/start"
-              className="w-full rounded-lg bg-signal-500 px-8 py-3.5 text-base font-semibold text-white shadow-glow transition hover:bg-signal-400 sm:w-auto"
-            >
-              {SITE.cta}
-            </Link>
-            <Link
-              href="/work"
-              className="w-full rounded-lg border border-white/15 px-8 py-3.5 text-base font-semibold text-white transition hover:border-white/30 sm:w-auto"
-            >
-              See our work
-            </Link>
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ink-950 to-transparent"
+        />
+        <div className="relative mx-auto max-w-6xl px-4 pb-24 pt-24 sm:px-6 sm:pt-32">
+          <div className="max-w-2xl">
+            <p className="inline-block rounded-full border border-signal-500/40 bg-signal-500/10 px-4 py-1.5 text-sm font-medium text-signal-300 backdrop-blur">
+              AI-powered visual studio for small businesses
+            </p>
+            <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl">
+              Visuals that win customers.{" "}
+              <span className="text-gradient">Delivered in days.</span>
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-100">
+              Ad creatives, product photography, branding, and social content —
+              produced by an AI engine, directed by human creatives, priced for
+              small business. The output of a $10k agency without the $10k.
+            </p>
+            <div className="mt-9 flex flex-col gap-4 sm:flex-row">
+              <Link
+                href="/start"
+                className="rounded-lg bg-signal-500 px-8 py-3.5 text-center text-base font-semibold text-white shadow-glow transition hover:bg-signal-400"
+              >
+                {SITE.cta}
+              </Link>
+              <Link
+                href="/work"
+                className="rounded-lg border border-white/20 bg-ink-950/40 px-8 py-3.5 text-center text-base font-semibold text-white backdrop-blur transition hover:border-white/40"
+              >
+                See our work
+              </Link>
+            </div>
+            <p className="mt-5 text-sm text-ink-300">
+              First deliverables in 72 hours · Unlimited revisions · Cancel anytime
+            </p>
           </div>
-          <p className="mt-5 text-sm text-ink-400">
-            First deliverables in 72 hours · Unlimited revisions · Cancel anytime
-          </p>
         </div>
       </section>
 
@@ -106,18 +121,33 @@ export default function HomePage() {
             <Link
               key={s.slug}
               href={`/services/${s.slug}`}
-              className="card-surface group rounded-2xl p-6 transition"
+              className="card-surface group overflow-hidden rounded-2xl transition"
             >
-              <p className="text-3xl">{s.emoji}</p>
-              <h3 className="mt-4 text-lg font-bold text-white group-hover:text-signal-300">
-                {s.name}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-200">
-                {s.subheadline}
-              </p>
-              <p className="mt-4 text-sm font-semibold text-signal-300">
-                From {s.pricing[0].price} →
-              </p>
+              <div className="relative aspect-[16/9] overflow-hidden bg-ink-800">
+                <Image
+                  src={SERVICE_IMAGES[s.slug]}
+                  alt={s.name}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition duration-300 group-hover:scale-105"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"
+                />
+                <p className="absolute bottom-3 left-4 text-2xl">{s.emoji}</p>
+              </div>
+              <div className="p-6 pt-4">
+                <h3 className="text-lg font-bold text-white group-hover:text-signal-300">
+                  {s.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-200">
+                  {s.subheadline}
+                </p>
+                <p className="mt-4 text-sm font-semibold text-signal-300">
+                  From {s.pricing[0].price} →
+                </p>
+              </div>
             </Link>
           ))}
           <div className="card-surface flex flex-col justify-center rounded-2xl border-dashed p-6">
@@ -214,10 +244,23 @@ export default function HomePage() {
               <Link
                 key={n.slug}
                 href={`/for/${n.slug}`}
-                className="card-surface group rounded-2xl p-5 text-center transition"
+                className="card-surface group overflow-hidden rounded-2xl text-center transition"
               >
-                <p className="text-3xl">{n.emoji}</p>
-                <p className="mt-3 text-sm font-bold text-white group-hover:text-signal-300">
+                <div className="relative aspect-[4/3] overflow-hidden bg-ink-800">
+                  <Image
+                    src={NICHE_IMAGES[n.slug]}
+                    alt={n.name}
+                    fill
+                    sizes="(max-width: 640px) 50vw, 20vw"
+                    className="object-cover transition duration-300 group-hover:scale-105"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-transparent"
+                  />
+                  <p className="absolute bottom-2 left-0 right-0 text-2xl">{n.emoji}</p>
+                </div>
+                <p className="p-4 text-sm font-bold text-white group-hover:text-signal-300">
                   {n.name}
                 </p>
               </Link>

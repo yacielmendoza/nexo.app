@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { LeadForm } from "@/components/LeadForm";
 import { NICHES, SITE } from "@/content/site";
+import { NICHE_IMAGES } from "@/content/images";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -34,9 +36,17 @@ export default async function NichePage({ params }: Props) {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
+        <Image
+          src={NICHE_IMAGES[niche.slug]}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-50"
+        />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-40 left-1/2 h-[24rem] w-[50rem] -translate-x-1/2 rounded-full bg-signal-500/15 blur-3xl"
+          className="absolute inset-0 bg-gradient-to-b from-ink-950/70 via-ink-950/80 to-ink-950"
         />
         <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-20 text-center sm:px-6">
           <p className="text-4xl">{niche.emoji}</p>
@@ -46,7 +56,7 @@ export default async function NichePage({ params }: Props) {
           <h1 className="mx-auto mt-4 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl">
             {niche.headline}
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-200">
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-100">
             {niche.subheadline}
           </p>
           <a

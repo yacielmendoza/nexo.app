@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { CtaSection } from "@/components/CtaSection";
 import { FaqList } from "@/components/FaqList";
 import { SERVICES, SITE } from "@/content/site";
+import { SERVICE_IMAGES } from "@/content/images";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -50,20 +52,32 @@ export default async function ServicePage({ params }: Props) {
           aria-hidden="true"
           className="pointer-events-none absolute -top-40 left-1/2 h-[24rem] w-[50rem] -translate-x-1/2 rounded-full bg-signal-500/15 blur-3xl"
         />
-        <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-20 sm:px-6">
-          <p className="text-4xl">{service.emoji}</p>
-          <h1 className="mt-5 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            {service.headline}
-          </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-200">
-            {service.subheadline}
-          </p>
-          <Link
-            href="/start"
-            className="mt-8 inline-block rounded-lg bg-signal-500 px-8 py-3.5 text-base font-semibold text-white shadow-glow transition hover:bg-signal-400"
-          >
-            {SITE.cta}
-          </Link>
+        <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-20 sm:px-6 lg:grid-cols-2">
+          <div>
+            <p className="text-4xl">{service.emoji}</p>
+            <h1 className="mt-5 text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              {service.headline}
+            </h1>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-200">
+              {service.subheadline}
+            </p>
+            <Link
+              href="/start"
+              className="mt-8 inline-block rounded-lg bg-signal-500 px-8 py-3.5 text-base font-semibold text-white shadow-glow transition hover:bg-signal-400"
+            >
+              {SITE.cta}
+            </Link>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 shadow-glow">
+            <Image
+              src={SERVICE_IMAGES[service.slug]}
+              alt={service.name}
+              fill
+              priority
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
+            />
+          </div>
         </div>
       </section>
 
